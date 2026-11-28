@@ -370,7 +370,7 @@ st.markdown("*For teaching cheminformatics – early disease detection & AI*")
 
 # Sidebar
 with st.sidebar:
-    st.markdown("### 🔬 DetectED Nonprofit")
+    st.markdown("### 🔬 DetectED Learning Labs")
     st.markdown("*Advancing disease detection through education*")
     
     st.markdown("---")
@@ -429,7 +429,7 @@ tab1, tab2, tab3 = st.tabs(["✏️ Draw Structure", "⌨️ Type SMILES", "📚
 
 with tab1:
     st.markdown("**Draw your molecule using the editor below:**")
-    st.markdown("*Click on atoms to add elements, drag to create bonds. Click 'Apply' when done.*")
+    st.markdown("*Click on atoms to add elements, drag to create bonds. Double click 'Apply' when done.*")
     
     try:
         drawn_smiles = st_ketcher(smiles)
@@ -507,7 +507,7 @@ if smiles.strip():
         if img:
             col_img, col_props = st.columns([1, 1])
             with col_img:
-                st.image(img, caption="2D Structure", use_container_width=True)
+                st.image(img, caption="2D Structure", use_column_width=True)
                 # Download button
                 buffered = BytesIO()
                 img.save(buffered, format="PNG")
